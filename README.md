@@ -1,2 +1,5 @@
-# tileclue-docs.github.io
-tileclue.com documentation and reference guides
+# TileClue Technical Notes
+
+Static companion documentation, benchmarks, and usage guides for [tileclue.com](https://tileclue.com/).
+
+Published at https://tileclue-docs.github.io/.
